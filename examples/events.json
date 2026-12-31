@@ -1,0 +1,4 @@
+[
+  {"id":"ex-1","type":"gate_access","action":"open_gate","actor":"operator-3","asset":"gate-1","zone":"depot","speed_kmh":0,"geofence_status":"inside","auth_level":3,"device_trust":95,"anomaly_score":4},
+  {"id":"ex-2","type":"data_export","action":"export_data","actor":"unknown","asset":"db-1","zone":"unknown","speed_kmh":0,"geofence_status":"unknown","auth_level":0,"device_trust":18,"anomaly_score":72}
+]

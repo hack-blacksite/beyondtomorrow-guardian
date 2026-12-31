@@ -1,0 +1,20 @@
+"""Built-in demo scenarios: one ALLOW, one REVIEW, one BLOCK, one fail-closed."""
+SCENARIOS = [
+    {"id": "evt-001-normal-delivery", "type": "vehicle_telemetry",
+     "action": "observe", "actor": "driver-42", "asset": "truck-07",
+     "zone": "depot-north", "speed_kmh": 48, "geofence_status": "inside",
+     "auth_level": 2, "device_trust": 92, "anomaly_score": 6},
+    {"id": "evt-002-geofence-exit", "type": "vehicle_telemetry",
+     "action": "observe", "actor": "driver-17", "asset": "van-12",
+     "zone": "port-corridor", "speed_kmh": 96, "geofence_status": "outside",
+     "auth_level": 2, "device_trust": 68, "anomaly_score": 41},
+    {"id": "evt-003-camera-disable", "type": "camera_event",
+     "action": "disable_camera", "actor": "unknown", "asset": "cam-gate-3",
+     "zone": "gate-3", "speed_kmh": 0, "geofence_status": "inside",
+     "auth_level": 0, "device_trust": 22, "anomaly_score": 88,
+     "tamper_detected": True, "unauthorized_access": True},
+    {"id": "evt-004-unknown-sensor", "type": "mystery_ping",
+     "action": "export_data", "actor": "unknown", "asset": "sensor-x",
+     "zone": "unknown", "speed_kmh": 0, "geofence_status": "unknown",
+     "auth_level": 1, "device_trust": 40, "anomaly_score": 55},
+]

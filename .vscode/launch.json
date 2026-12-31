@@ -1,0 +1,4 @@
+{"version":"0.2.0","configurations":[
+ {"name":"Guardian Demo","type":"debugpy","request":"launch","program":"${workspaceFolder}/run.py","args":["demo"],"console":"integratedTerminal"},
+ {"name":"Guardian Server","type":"debugpy","request":"launch","program":"${workspaceFolder}/run.py","args":["serve","--port","8765"],"console":"integratedTerminal"}
+]}
